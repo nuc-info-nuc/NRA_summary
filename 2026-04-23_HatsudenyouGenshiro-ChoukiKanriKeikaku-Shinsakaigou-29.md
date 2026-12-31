@@ -62,7 +62,7 @@ graph TD
     classDef task fill:#fff9c4,stroke:#fbc02d,stroke-width:4px;
     classDef agree fill:#f5f5f5,stroke:#424242,stroke-width:2px;
 
-    A1["【説明】九州電力: 雑固体焼却炉建屋の特別点検結果の反映と、監視試験規格(JAC4201)の年版変更を行う"]:::desc
+    A1["【説明】九州電力: 雑固体焼却炉建屋の特別点検結果の反映と、監視試験規格(JEAC4201)の年版変更を行う"]:::desc
     
     A2["【指摘】規制庁: 雑固体焼却炉建屋内の焼却炉からの熱がコンクリートに与える影響は？"]:::point
     A3["【回答】九州電力: 焼却炉の断熱により、強度低下に及ぶような熱の伝達はない"]:::ans

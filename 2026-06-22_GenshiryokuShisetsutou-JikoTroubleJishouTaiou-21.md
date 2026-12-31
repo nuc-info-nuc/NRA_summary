@@ -62,7 +62,7 @@ classDef homework fill:#fff3e0,stroke:#e65100,stroke-width:3px,color:#e65100,fon
 classDef agreement fill:#fafafa,stroke:#424242,stroke-width:2px;
 
 P1["【論点】FAC発生メカニズムと減肉速度の定量的評価"]:::point
-E1["【説明】キャップの減肉速度は二次系配管の最大値と同程度。工場調査の波面観察等からFACと推定"]:::explanation
+E1["【説明】キャップの減肉速度は二次系配管の最大値と同程度。工場調査の破面観察等からFACと推定"]:::explanation
 I1["【指摘】流速が倍違う車室(80m/s)とキャップ(40m/s)で減肉量が同じになるメカニズムの定量的考察や文献による裏付けが必要"]:::issue
 A1["【回答】キャップは分流が当たり液膜ができ乱れるなど状況が異なる。定量的な予測は難しいが、文献等を用いて具体的に説明する資料を検討・追記する"]:::answer
 
